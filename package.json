@@ -32,5 +32,11 @@
         "path": "./themes/Zukarai Theme-color-theme.json"
       }
     ]
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "test": "node --test",
+    "check": "node scripts/build.ts && git diff --exit-code themes && node --test"
   }
 }
